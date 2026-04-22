@@ -1,0 +1,11 @@
+# ============================================================
+# requirements.txt — Python packages this project depends on
+# ============================================================
+# Install ALL of these at once by running:
+#   pip install -r requirements.txt
+# ============================================================
+
+pytest>=7.4.0
+requests>=2.31.0
+pytest-html>=4.0.0
+pytest-xdist>=3.3.0
